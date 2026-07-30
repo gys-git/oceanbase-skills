@@ -1,7 +1,7 @@
 {
   "name": "seekdb",
   "version": "2.0.0",
-  "description": "OceanBase SeekDB skill bundle — install, build, documentation lookup, seekdb-cli, data import (CSV/Excel), and query/export (scalar + hybrid search)",
+  "description": "OceanBase SeekDB skill bundle — obd lifecycle and HA, install, build, documentation lookup, seekdb-cli, data import, and query/export",
   "keywords": [
     "oceanbase",
     "seekdb",
@@ -15,6 +15,7 @@
   ],
   "files": [
     "SKILL.md",
+    "references/",
     "install/",
     "build/",
     "docs/",

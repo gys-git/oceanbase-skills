@@ -1,4 +1,4 @@
-# seekdb HA Operations
+# OBD SeekDB HA Operations
 
 Primary-standby switchover, failover, and decouple procedures.
 

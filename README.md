@@ -15,14 +15,13 @@ Each skill is a self-contained directory with a `SKILL.md` file (plus optional `
 | [`oceanbase-deploy`](./skills/oceanbase-deploy/) | Overview & routing — start here if unsure which skill to use |
 | [`cluster-management`](./skills/oceanbase-deploy/cluster-management/) | Cluster lifecycle: deploy, start, stop, upgrade, scale out, OCP CE takeover, monitoring |
 | [`tenant-management`](./skills/oceanbase-deploy/tenant-management/) | Tenant CRUD, backup, restore, workload optimization |
-| [`seekdb (obd)`](./skills/oceanbase-deploy/seekdb/) | obd-managed SeekDB: primary-standby HA (switchover / failover / decouple) |
 | [`testing-and-benchmark`](./skills/oceanbase-deploy/testing-and-benchmark/) | Sysbench, TPC-H, TPC-C, mysqltest benchmarks |
 
-### seekdb — SeekDB Full Lifecycle Skills (install / build / docs / CLI / import / query)
+### seekdb — SeekDB Full Lifecycle Skills (OBD / install / build / docs / CLI / import / query)
 
 | Skill | Description |
 |-------|-------------|
-| [`seekdb`](./skills/seekdb/) | Overview & routing for standalone SeekDB |
+| [`seekdb`](./skills/seekdb/) | Overview & routing, including `obd seekdb` lifecycle and primary-standby HA |
 | [`seekdb/install`](./skills/seekdb/install/) | Install/deploy SeekDB via Homebrew, Docker, yum, apt, pip, Windows MSI |
 | [`seekdb/build`](./skills/seekdb/build/) | Build SeekDB from source for macOS, Linux, Android, Windows, Python wheel |
 | [`seekdb/docs`](./skills/seekdb/docs/) | Documentation search — SQL syntax, vector/hybrid search, SDK, integration, deployment; ~1000 doc catalog entries |
@@ -39,7 +38,13 @@ Each skill is a self-contained directory with a `SKILL.md` file (plus optional `
 ### Install via skills.sh (recommended)
 
 ```bash
-# install all skills from this repo
+# Install the oceanbase-deploy skill (includes all sub-skills)
+npx skills add oceanbase/oceanbase-skills --skill oceanbase-deploy
+
+# Install the seekdb skill
+npx skills add oceanbase/oceanbase-skills --skill seekdb
+
+# Or install all skills from this repo
 npx skills add oceanbase/oceanbase-skills
 ```
 
@@ -57,7 +62,7 @@ cd oceanbase-skills
 mkdir -p .claude/skills
 cp -R skills/oceanbase-deploy .claude/skills/
 
-# SeekDB standalone skill bundle (install + build + docs + cli + importing + querying)
+# SeekDB skill bundle (OBD lifecycle/HA + install + build + docs + cli + importing + querying)
 cp -R skills/seekdb .claude/skills/
 ```
 
@@ -131,7 +136,7 @@ Create a tenant named mysql on test-cluster
 Configure the backup path for the mysql tenant on test-cluster and run a backup
 ```
 
-### SeekDB (obd-managed HA)
+### SeekDB (`obd seekdb` lifecycle and HA)
 
 ```text
 Deploy and start a SeekDB instance
@@ -145,7 +150,7 @@ Create a SeekDB primary-standby cluster and tell me how to deploy the primary an
 Show the topology of seekdb-test — if the primary goes down, should I use switchover or failover
 ```
 
-### SeekDB (standalone install / build)
+### SeekDB (install / build)
 
 ```text
 Install SeekDB on my Mac
@@ -216,15 +221,13 @@ oceanbase-skills/
     │   ├── tenant-management/         # Tenant ops
     │   │   ├── SKILL.md
     │   │   └── references/
-    │   ├── seekdb/                    # obd-managed SeekDB HA
-    │   │   ├── SKILL.md
-    │   │   └── references/
     │   └── testing-and-benchmark/     # Benchmarks
     │       ├── SKILL.md
     │       └── references/
-    └── seekdb/                        # Standalone SeekDB — full lifecycle
+    └── seekdb/                        # SeekDB — full lifecycle
         ├── SKILL.md                   # Overview & routing (6 sub-skills)
         ├── package.json
+        ├── references/                # obd seekdb lifecycle and HA
         ├── install/                   # Install via Homebrew/Docker/yum/apt/pip/MSI
         │   ├── SKILL.md
         │   └── references/

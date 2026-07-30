@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "oceanbase-deploy",
-      "description": "OceanBase deployment and operations skills via obd — cluster lifecycle, tenant management, SeekDB HA, and benchmarking",
+      "description": "OceanBase deployment and operations skills via obd — cluster lifecycle, tenant management, and benchmarking",
       "source": "./",
       "strict": false,
       "skills": [
@@ -20,7 +20,7 @@
     },
     {
       "name": "seekdb",
-      "description": "SeekDB skill bundle — install/deploy, build-from-source, documentation lookup, seekdb-cli, data import (CSV/Excel), and query/export (scalar + hybrid search)",
+      "description": "SeekDB skill bundle — obd lifecycle and HA, install/deploy, build-from-source, documentation lookup, seekdb-cli, data import, and query/export",
       "source": "./",
       "strict": false,
       "skills": [

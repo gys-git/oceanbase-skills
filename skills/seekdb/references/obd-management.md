@@ -1,28 +1,8 @@
----
-name: seekdb
-description: Manage seekdb instances using obd seekdb commands. Install, deploy, start, stop, destroy, and takeover seekdb. Set up primary-standby replication, perform switchover, failover, and decouple operations. Use when users mention seekdb, obd seekdb, or need a lightweight OceanBase-based database with primary-standby HA capabilities.
-compatibility: Requires obd CLI with seekdb support.
-metadata:
-  author: oceanbase
-  version: "1.0"
----
-
-# seekdb Management (obd seekdb)
+# Manage SeekDB with OBD (`obd seekdb`)
 
 seekdb is a lightweight database component managed by OBD. All `obd seekdb` commands only apply to deployments containing the seekdb component.
 
-## When to Use This Skill
-
-- Installing or deploying seekdb instances
-- Managing seekdb lifecycle (start, stop, restart, destroy)
-- Setting up primary-standby replication
-- Performing switchover, failover, or decouple operations
-- Taking over existing seekdb instances not deployed by OBD
-
-**For OceanBase cluster management:** Use [cluster-management](../cluster-management/SKILL.md).
-**For tenant operations:** Use [tenant-management](../tenant-management/SKILL.md).
-
----
+Use this reference when the user explicitly requests `obd seekdb`, an OBD-managed SeekDB deployment, or primary-standby HA operations.
 
 ## Command Reference
 
@@ -71,11 +51,11 @@ Primary and standby **must be on different IPs**. If deployed on the same IP, OB
 
 ## Install Modes
 
-See [references/install-modes.md](references/install-modes.md) for detailed install mode behavior, TTY requirements, and non-interactive deployment limitations.
+See [obd-install-modes.md](obd-install-modes.md) for detailed install mode behavior, TTY requirements, and non-interactive deployment limitations.
 
 ## HA Operations
 
-See [references/ha-operations.md](references/ha-operations.md) for detailed switchover, failover, and decouple procedures.
+See [obd-ha-operations.md](obd-ha-operations.md) for detailed switchover, failover, and decouple procedures.
 
 ---
 
@@ -96,11 +76,3 @@ obd seekdb display my-seekdb -g
 ```bash
 obd seekdb takeover my-seekdb --home-path /home/admin/seekdb
 ```
-
----
-
-## Related Skills
-
-- [cluster-management](../cluster-management/SKILL.md) — OceanBase cluster lifecycle
-- [tenant-management](../tenant-management/SKILL.md) — Tenant operations
-- [testing-and-benchmark](../testing-and-benchmark/SKILL.md) — Performance testing

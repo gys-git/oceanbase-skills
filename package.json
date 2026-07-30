@@ -1,7 +1,7 @@
 {
   "name": "oceanbase-skills",
   "version": "2.0.0",
-  "description": "OceanBase AI Agent Skills — cluster management, tenant management, SeekDB, testing and benchmarks via obd",
+  "description": "OceanBase AI Agent Skills — separate OceanBase OBD operations and SeekDB full-lifecycle skill bundles",
   "main": "skills/oceanbase-deploy/SKILL.md",
   "workspaces": [
     "skills/*"

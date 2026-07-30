@@ -1,4 +1,4 @@
-# seekdb Install Modes
+# OBD SeekDB Install Modes
 
 Detailed behavior of seekdb installation modes and their constraints.
 

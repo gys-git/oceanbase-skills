@@ -96,4 +96,3 @@ When testing OCP-related functionality, default to `ocp-ce`. If a test mentions 
 
 - [cluster-management](../cluster-management/SKILL.md) — Deploy and manage clusters
 - [tenant-management](../tenant-management/SKILL.md) — Create test tenants
-- [seekdb](../seekdb/SKILL.md) — seekdb operations

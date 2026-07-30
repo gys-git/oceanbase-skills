@@ -1,7 +1,7 @@
 {
   "name": "oceanbase-deploy",
   "version": "2.0.0",
-  "description": "OceanBase OBD deploy & ops overview skill — routes to cluster-management, tenant-management, seekdb, testing-and-benchmark",
+  "description": "OceanBase OBD deploy & ops overview skill — routes to cluster-management, tenant-management, and testing-and-benchmark",
   "keywords": [
     "oceanbase",
     "obd",
@@ -16,7 +16,6 @@
     "README.md",
     "cluster-management/",
     "tenant-management/",
-    "seekdb/",
     "testing-and-benchmark/"
   ],
   "repository": {

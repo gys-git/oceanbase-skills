@@ -31,14 +31,12 @@ oceanbase-skills/
 │       ├── tenant-management/    # Tenant ops
 │       │   ├── SKILL.md
 │       │   └── references/
-│       ├── seekdb/               # obd-managed SeekDB: lifecycle & HA
-│       │   ├── SKILL.md
-│       │   └── references/
 │       └── testing-and-benchmark/ # Benchmarks
 │           ├── SKILL.md
 │           └── references/
-└── seekdb/                       # SeekDB product skill family (standalone)
+└── seekdb/                       # SeekDB full-lifecycle skill family
     ├── SKILL.md                  # Overview & routing
+    ├── references/               # obd seekdb lifecycle & HA
     ├── install/                  # Install on Linux/macOS/Windows
     │   ├── SKILL.md
     │   └── references/
@@ -63,9 +61,8 @@ oceanbase-skills/
 | `skills/oceanbase-deploy` | `oceanbase-deploy` | Overview and routing to specialized skills |
 | `skills/oceanbase-deploy/cluster-management` | `cluster-management` | Cluster deploy, start, stop, upgrade, OCP CE, monitoring |
 | `skills/oceanbase-deploy/tenant-management` | `tenant-management` | Tenant CRUD, backup, restore |
-| `skills/oceanbase-deploy/seekdb` | `seekdb` | obd-managed SeekDB lifecycle, primary-standby HA |
 | `skills/oceanbase-deploy/testing-and-benchmark` | `testing-and-benchmark` | Sysbench, TPC-H, TPC-C, mysqltest |
-| `seekdb` | `seekdb` (product) | Standalone SeekDB product: overview and routing |
+| `seekdb` | `seekdb` | Full SeekDB lifecycle, including OBD management and primary-standby HA |
 | `seekdb/install` | `seekdb-install` | Install SeekDB on Linux/macOS/Windows (Homebrew / Docker / yum / apt / MSI / pip) |
 | `seekdb/build` | `seekdb-build` | Build SeekDB from source: macOS, Linux, Android cross, Windows, Python wheel |
 
