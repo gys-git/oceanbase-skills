@@ -1,0 +1,194 @@
+skills/oceanseek-ops/scripts/single_lab/helm.sh
+  s_19b6fcec2858c8::t_37d6d275991a63 1-80
+skills/oceanseek-ops/scripts/lab-vault.sh
+  s_19b6fcec2858c8::t_e5af5a75b33d8a 1-39
+skills/oceanseek-ops/scripts/ocp_lab/preflight.sh
+  s_19b6fcec2858c8::t_56d78bfe9816ce 1-33
+tests/test_release_evidence.py
+  s_19b6fcec2858c8::t_9bca146e586d7f 35-43
+  s_19b6fcec2858c8::t_a44270ba6419e7 57,100-103
+skills/oceanseek-ops/scripts/ocp_lab/audit.py
+  s_19b6fcec2858c8::t_d5a0c26183e845 1-60
+skills/oceanseek-ops/references/preflight.md
+  s_19b6fcec2858c8::t_6e2af91d004c3a 1-93
+skills/oceanseek-ops/scripts/single_lab/install.sh
+  s_19b6fcec2858c8::t_30e44325f5c8ef 1-48
+skills/oceanseek-ops/assets/source-profile.yaml
+  s_19b6fcec2858c8::t_8f9080af9d357a 1-15
+skills/oceanseek-ops/scripts/tenant-drill.py
+  s_19b6fcec2858c8::t_8345a0f29a7060 1-141
+skills/oceanseek-ops/agents/openai.yaml
+  s_19b6fcec2858c8::t_766b64cfe6d71e 1-4
+skills/oceanseek-ops/scripts/helm-retained.py
+  s_19b6fcec2858c8::t_5a4c455fdcd901 1-333
+skills/oceanseek-ops/scripts/single_lab/registry.py
+  s_19b6fcec2858c8::t_ba6b0cbde412b3 1-79
+skills/oceanseek-ops/tests/test_single_lab.py
+  s_19b6fcec2858c8::t_0602c48cb8a51f 1-125
+skills/oceanseek-ops/scripts/single_lab/prepare.sh
+  s_19b6fcec2858c8::t_eb02316954c049 1-56
+.qoder-plugin/plugin.json
+  s_19b6fcec2858c8::t_5267e2f64f15d4 3,5,10,17-18
+skills/oceanseek-ops/references/compatibility.md
+  s_19b6fcec2858c8::t_86725d5f0be123 1-94
+skills/oceanseek-ops/references/lab-ops.md
+  s_19b6fcec2858c8::t_4d515251800273 1-151
+skills/oceanseek-ops/scripts/ocp_lab/manifest
+  s_19b6fcec2858c8::t_791486da5f9df8 1-11
+skills/oceanseek-ops/scripts/ocp_lab/objects.py
+  s_19b6fcec2858c8::t_542c3df5872280 1-61
+skills/oceanseek-ops/scripts/minio_cleanup.py
+  s_19b6fcec2858c8::t_4aaa95da74b85f 1-56
+package.json
+  s_19b6fcec2858c8::t_86d9c56e0231d7 3-4,33-38,48
+skills/oceanseek-ops/tests/test_publisher_tools.py
+  s_19b6fcec2858c8::t_189043ff79c987 1-130
+skills/oceanseek-ops/scripts/ocp_lab/verify-sql
+  s_19b6fcec2858c8::t_f80cb87a9fbda8 1-35
+skills/oceanseek-ops/assets/deployment-record.yaml
+  s_19b6fcec2858c8::t_a48f29fd9d78e8 1-49
+skills/oceanseek-ops/scripts/ocp_lab/minio.sh
+  s_19b6fcec2858c8::t_e84cfc05f8f151 1-46
+skills/oceanseek-ops/assets/values-resources.yaml
+  s_19b6fcec2858c8::t_a1af1710da86da 1-14
+skills/oceanseek-ops/scripts/manual_confirm.py
+  s_19b6fcec2858c8::t_3fdbb4a351643f 1-28
+skills/oceanseek-ops/tests/test_lifecycle.py
+  s_19b6fcec2858c8::t_4bd0bbeff03bda 1-252
+scripts/validate-package-contents.mjs
+  s_19b6fcec2858c8::t_0a1213011e8f55 84-92
+skills/oceanseek-ops/scripts/single_lab/observer-extra.yaml
+  s_19b6fcec2858c8::t_2be9b5e1cc2f7b 1-35
+skills/oceanseek-ops/scripts/ocp_lab/destroy.py
+  s_19b6fcec2858c8::t_285ea5008b1fbf 1-99
+skills/oceanseek-ops/assets/compose-custom.env
+  s_19b6fcec2858c8::t_d5194bfc95530b 1-10
+skills/oceanseek-ops/scripts/single_lab/sql.sh
+  s_19b6fcec2858c8::t_3b2b771e774ae2 1-34
+skills/oceanseek-ops/references/ocp-lab.md
+  s_19b6fcec2858c8::t_a72764d68ca557 1-69
+skills/oceanseek-ops/references/ocp.md
+  s_19b6fcec2858c8::t_674f327c89d8fd 1-195
+skills/oceanseek-ops/assets/values-clusterip.yaml
+  s_19b6fcec2858c8::t_6389d21d4185cf 1-7
+skills/oceanbase-deploy/package.json
+  s_19b6fcec2858c8::t_971bbd4a5bab09 3
+skills/oceanseek-ops/scripts/single_lab/files.lock
+  s_19b6fcec2858c8::t_d7eca99079af54 1-7
+skills/oceanseek-ops/SKILL.md
+  s_19b6fcec2858c8::t_1c11c12fdabe8c 1-77
+skills/oceanseek-ops/scripts/single-lab.py
+  s_19b6fcec2858c8::t_b29f91599230ff 1-109
+skills/oceanseek-ops/scripts/ocp_lab/prepare.py
+  s_19b6fcec2858c8::t_116504b67554f6 1-190
+skills/oceanseek-ops/scripts/ocp-lab.sh
+  s_19b6fcec2858c8::t_272944140ab034 1-85
+skills/oceanseek-ops/tests/test_compose_memory.py
+  s_19b6fcec2858c8::t_ac8968d0a6e755 1-142
+skills/oceanseek-ops/scripts/single_lab/compose.sh
+  s_19b6fcec2858c8::t_f5d5e49c6ae77a 1-82
+README.md
+  s_19b6fcec2858c8::t_493ca685046ef1 34-37,53-55,76-78,233,271
+skills/oceanseek-ops/scripts/lab-ops.sh
+  s_19b6fcec2858c8::t_dc750e69ace918 1-364
+skills/oceanseek-ops/assets/values-external-storage.yaml
+  s_19b6fcec2858c8::t_f2e1b61fa178d8 1-13
+skills/oceanseek-ops/scripts/lab-uninstall.sh
+  s_19b6fcec2858c8::t_2a97c448b9ef85 1-146
+skills/oceanseek-ops/assets/ocp.json
+  s_19b6fcec2858c8::t_37efe0eb181a78 1-41
+skills/oceanseek-ops/scripts/helm-maintenance.py
+  s_19b6fcec2858c8::t_fc3392b9cdc37c 1-209
+skills/oceanseek-ops/references/customization.md
+  s_19b6fcec2858c8::t_40ee1e7f752bd0 1-106
+skills/oceanseek-ops/scripts/single_lab/packages.sh
+  s_19b6fcec2858c8::t_3edaa4818b65dd 1-20
+skills/oceanseek-ops/scripts/ocp_lab/configure.py
+  s_19b6fcec2858c8::t_7d484fd2709a17 1-56
+skills/oceanseek-ops/scripts/ocp_lab/metadb.py
+  s_19b6fcec2858c8::t_7d9bca3b10029b 1-70
+skills/oceanseek-ops/README.md
+  s_19b6fcec2858c8::t_364e2a1727e869 1-62
+skills/oceanseek-ops/tests/test_ocp_redact.py
+  s_19b6fcec2858c8::t_8d7f68f5ee5026 1-42
+skills/oceanseek-ops/scripts/helm_minio.py
+  s_19b6fcec2858c8::t_eba13a261c4ac3 1-81
+skills/oceanseek-ops/scripts/ocp.py
+  s_19b6fcec2858c8::t_aaa77f9632a1b8 1-442
+skills/oceanseek-ops/references/single-lab.md
+  s_19b6fcec2858c8::t_a598469e683451 1-76
+skills/oceanseek-ops/scripts/ocp_lab/obd.sh
+  s_19b6fcec2858c8::t_e7686984410aa4 1-20
+skills/oceanseek-ops/references/releases.md
+  s_19b6fcec2858c8::t_2107b5c0728645 1-104
+skills/oceanseek-ops/scripts/lab-drill.py
+  s_19b6fcec2858c8::t_da8f7f1cd1485f 1-86
+skills/oceanseek-ops/tests/test_removal.py
+  s_19b6fcec2858c8::t_7f6599b089e531 1-283
+skills/oceanseek-ops/scripts/ocp_lab/hook.py
+  s_19b6fcec2858c8::t_d304c698f4c66f 1-57
+skills/oceanseek-ops/scripts/ocp_lab/minio_host.py
+  s_19b6fcec2858c8::t_ba0a4bfa3821d4 1-77
+skills/oceanseek-ops/tests/test_ocp_lab.py
+  s_19b6fcec2858c8::t_854f2786bea278 1-118
+skills/oceanseek-ops/scripts/ocp_lab/api.py
+  s_19b6fcec2858c8::t_655b2e1fbf496a 1-41
+.claude-plugin/marketplace.json
+  s_19b6fcec2858c8::t_134f05b454ffe0 8-9,29-37
+skills/oceanseek-ops/tests/test_storage_destroy.py
+  s_19b6fcec2858c8::t_6b72d48d96b423 1-227
+skills/oceanseek-ops/scripts/single_lab/images.lock
+  s_19b6fcec2858c8::t_90e947c5dfc377 1-18
+skills/oceanseek-ops/tests/test_ocp_guard.py
+  s_19b6fcec2858c8::t_269cfc6c53cca2 1-217
+skills/oceanseek-ops/scripts/single_lab/memory.py
+  s_19b6fcec2858c8::t_4355d8fe3d218d 1-187
+skills/oceanseek-ops/scripts/single_lab/build.py
+  s_19b6fcec2858c8::t_e72acbb960e535 1-157
+skills/oceanseek-ops/references/operations.md
+  s_19b6fcec2858c8::t_5c1205a2471d2d 1-78
+skills/oceanseek-ops/scripts/ocp_lab/s3check.py
+  s_19b6fcec2858c8::t_a9f5a6298711da 1-67
+skills/oceanseek-ops/scripts/ocp_lab/requests-audit.py
+  s_19b6fcec2858c8::t_a41d27edcc58dc 1-27
+skills/oceanseek-ops/tests/test_helm_destroy.py
+  s_19b6fcec2858c8::t_480cb79ca46865 1-161
+skills/oceanseek-ops/scripts/compose_destroy.py
+  s_19b6fcec2858c8::t_a28dce875cb1e7 1-137
+skills/oceanseek-ops/scripts/ocp-remove.py
+  s_19b6fcec2858c8::t_3585f4f04ab90c 1-250
+skills/oceanseek-ops/scripts/ocp_lab/template.yaml
+  s_19b6fcec2858c8::t_f3ffa6c014be21 1-76
+skills/oceanseek-ops/references/helm.md
+  s_19b6fcec2858c8::t_7fbe59adf365d4 1-91
+docs/RELEASING.md
+  s_19b6fcec2858c8::t_b3e03e87efbd9c 20,26,31
+AGENTS.md
+  s_19b6fcec2858c8::t_1336575594ef2b 44,62,77
+skills/oceanseek-ops/scripts/ocp_lab/redact.py
+  s_19b6fcec2858c8::t_b12356a75aeb06 1-28
+skills/oceanseek-ops/scripts/lab-change.sh
+  s_19b6fcec2858c8::t_5365cdfe942d0b 1-257
+skills/oceanseek-ops/references/lifecycle.md
+  s_19b6fcec2858c8::t_1866d795e9b002 1-89
+skills/oceanseek-ops/references/compose.md
+  s_19b6fcec2858c8::t_e2aa968a286f4e 1-219
+skills/oceanseek-ops/scripts/ocp_lab/packages.sh
+  s_19b6fcec2858c8::t_7f7c8477a97e9a 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "3bd1e70c03fc60216bc7dda5b21c2905e9944853",
+  "prompts": {},
+  "sessions": {
+    "s_19b6fcec2858c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4d7-87e8-70c1-8345-a498b02233c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  }
+}
