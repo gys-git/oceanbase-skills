@@ -1,0 +1,39 @@
+.claude-plugin/marketplace.json
+  s_19b6fcec2858c8::t_7c4176d7cc0228 31,36
+.qoder-plugin/plugin.json
+  s_19b6fcec2858c8::t_102c70ce8a2bc0 18
+AGENTS.md
+  s_19b6fcec2858c8::t_25e766ab3508a6 44,62,77,92,99
+README.md
+  s_19b6fcec2858c8::t_7fdff3bccda50c 34,36,53-54,77-78,233
+docs/RELEASING.md
+  s_19b6fcec2858c8::t_e5868935940509 20,31
+package.json
+  s_19b6fcec2858c8::t_1a06fc4a77d930 33-38
+scripts/validate-package-contents.mjs
+  s_19b6fcec2858c8::t_493171a64a7b3a 84-95
+skills/oceanseek/README.md
+  s_19b6fcec2858c8::t_1b0a9aad0b0036 1,19,22-24
+skills/oceanseek/SKILL.md
+  s_19b6fcec2858c8::t_ec9235524d873c 2
+skills/oceanseek/agents/openai.yaml
+  s_19b6fcec2858c8::t_334f15b69401da 2,4
+tests/test_release_evidence.py
+  s_19b6fcec2858c8::t_f5396535eac24a 35-46,103-108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b49922d6c1eb60bd2d63b031fca12bda2484de6b",
+  "prompts": {},
+  "sessions": {
+    "s_19b6fcec2858c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4d7-87e8-70c1-8345-a498b02233c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  }
+}
