@@ -1,0 +1,33 @@
+scripts/validate-package-contents.mjs
+  s_19b6fcec2858c8::t_294161a3001a53 93-94
+skills/oceanseek-ops/README.md
+  s_19b6fcec2858c8::t_9edebd49b16b94 5-6
+skills/oceanseek-ops/references/releases.md
+  s_19b6fcec2858c8::t_b1490caa3194ce 3-8
+skills/oceanseek-ops/scripts/single_lab/LICENSE-ob-operator.txt
+  s_19b6fcec2858c8::t_3407765c2e4361 1-45
+skills/oceanseek-ops/scripts/single_lab/THIRD-PARTY-NOTICES.md
+  s_19b6fcec2858c8::t_ba1823ca562e70 1-31
+skills/oceanseek-ops/scripts/single_lab/build.py
+  s_19b6fcec2858c8::t_dae6c9b36e3e76 150-153
+skills/oceanseek-ops/tests/test_compose_memory.py
+  s_19b6fcec2858c8::t_f56dcdcba26c08 130-133
+tests/test_release_evidence.py
+  s_19b6fcec2858c8::t_0bfbd3f44db8ba 44-45,104-105
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "cf44008e80c609edfff6243a561e52b12d5fae30",
+  "prompts": {},
+  "sessions": {
+    "s_19b6fcec2858c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4d7-87e8-70c1-8345-a498b02233c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  }
+}
