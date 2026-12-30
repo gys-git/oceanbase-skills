@@ -1,0 +1,49 @@
+docs/RELEASING.md
+  s_19b6fcec2858c8::t_8f39f68cee02d3 3
+package.json
+  s_19b6fcec2858c8::t_90df6599dc77a2 36
+scripts/validate-package-contents.mjs
+  s_19b6fcec2858c8::t_d67833cf8b9bb7 87
+skills/oceanseek/LICENSE
+  s_19b6fcec2858c8::t_22fa888450b837 1-201
+skills/oceanseek/README.md
+  s_19b6fcec2858c8::t_99a87de7cdd00e 3-13,44,58
+skills/oceanseek/package.json
+  s_19b6fcec2858c8::t_cd6b6d3b7a112a 8
+skills/oceanseek/references/ocp-lab.md
+  s_19b6fcec2858c8::t_ac3fb59e8c9937 15,21,52-53,67
+skills/oceanseek/references/single-lab.md
+  s_19b6fcec2858c8::t_c1c088a0e965ae 14
+skills/oceanseek/scripts/lab-vault.sh
+  s_19b6fcec2858c8::t_31a5f5ee96e501 25-31
+skills/oceanseek/scripts/ocp-lab.sh
+  s_19b6fcec2858c8::t_8fe7056c1c868f 62
+skills/oceanseek/scripts/ocp_lab/hook.py
+  s_19b6fcec2858c8::t_14fb0c49cf6560 18,43
+skills/oceanseek/scripts/ocp_lab/minio.sh
+  s_19b6fcec2858c8::t_fa4f7f6f27e1c7 3,32-39
+skills/oceanseek/scripts/ocp_lab/obd.sh
+  s_19b6fcec2858c8::t_1b997f709c23b9 14-40,45,47-49
+skills/oceanseek/tests/test_lab_security.py
+  s_19b6fcec2858c8::t_bcbc5e331fb488 1-112
+skills/oceanseek/tests/test_ocp_lab.py
+  s_19b6fcec2858c8::t_afcebe21f7718d 96
+tests/test_release_evidence.py
+  s_19b6fcec2858c8::t_31b17c85c2e760 36,105,180-184
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "767eb73cc5aa0ed0128e100f27167a88010ca6f7",
+  "prompts": {},
+  "sessions": {
+    "s_19b6fcec2858c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4d7-87e8-70c1-8345-a498b02233c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  }
+}
