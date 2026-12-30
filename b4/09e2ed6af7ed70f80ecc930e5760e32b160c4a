@@ -1,0 +1,53 @@
+scripts/validate-package-contents.mjs
+  s_19b6fcec2858c8::t_9d90e64f1989ad 89,93
+skills/oceanseek-ops/README.md
+  s_19b6fcec2858c8::t_855c77e0aa4cd7 5
+skills/oceanseek-ops/SKILL.md
+  s_19b6fcec2858c8::t_686a5f8410b66b 12-15
+skills/oceanseek-ops/references/compatibility.md
+  s_19b6fcec2858c8::t_fa5cc29378e04e 42-45
+skills/oceanseek-ops/references/helm.md
+  s_19b6fcec2858c8::t_3f620cb44200f0 3-18
+skills/oceanseek-ops/references/releases.md
+  s_19b6fcec2858c8::t_3448de66941355 5,7,16,24
+skills/oceanseek-ops/references/single-lab.md
+  s_19b6fcec2858c8::t_dd35b52fb502aa 3
+skills/oceanseek-ops/scripts/helm-release.py
+  s_19b6fcec2858c8::t_86b20b0589c372 1-118
+skills/oceanseek-ops/scripts/lab-change.sh
+  s_19b6fcec2858c8::t_9d870048d7f3d8 21
+skills/oceanseek-ops/scripts/lab-ops.sh
+  s_19b6fcec2858c8::t_d1d365ccbfb516 49-56,70-73
+skills/oceanseek-ops/scripts/single_lab/build.py
+  s_19b6fcec2858c8::t_9ec6e2b299e0ef 42
+skills/oceanseek-ops/scripts/single_lab/files.lock
+  s_19b6fcec2858c8::t_67d2aab02c7edb 7
+skills/oceanseek-ops/scripts/single_lab/helm.sh
+  s_19b6fcec2858c8::t_38a401d84450b4 45-46,55
+skills/oceanseek-ops/scripts/single_lab/images.lock
+  s_19b6fcec2858c8::t_be4f84d1cd146f 1-2,8,11-12
+skills/oceanseek-ops/tests/test_compose_memory.py
+  s_19b6fcec2858c8::t_f8f49761a71ba2 134
+skills/oceanseek-ops/tests/test_helm_release.py
+  s_19b6fcec2858c8::t_00481362911799 1-61
+skills/oceanseek-ops/tests/test_single_lab.py
+  s_19b6fcec2858c8::t_f36e65bd2f2857 79,108
+tests/test_release_evidence.py
+  s_19b6fcec2858c8::t_d9c244a13a1490 40,44,104,108
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b409e2ed6af7ed70f80ecc930e5760e32b160c4a",
+  "prompts": {},
+  "sessions": {
+    "s_19b6fcec2858c8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c4d7-87e8-70c1-8345-a498b02233c2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  }
+}
