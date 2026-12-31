@@ -1,0 +1,19 @@
+docs/release-evidence/v2.1.0.md
+  s_b8b18725657b05::t_ea2d3d3ee32a5d 3-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "4f162782d6f7989dfc02c58e721b73ee9b5e01ea",
+  "prompts": {},
+  "sessions": {
+    "s_b8b18725657b05": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c1a1-7339-7082-b58a-2dfeb304c35b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  }
+}
