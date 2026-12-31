@@ -1,0 +1,43 @@
+skills/oceanseek/references/compose.md
+  s_b8b18725657b05::t_4768139d9ef0c0 103
+  s_b8b18725657b05::t_52c6079e2c64b9 105-110
+  s_b8b18725657b05::t_c973d0848f275c 101
+skills/oceanseek/scripts/ocp-lab.sh
+  s_b8b18725657b05::t_c973d0848f275c 80
+  s_b8b18725657b05::t_52c6079e2c64b9 81
+skills/oceanseek/scripts/single_lab/install.sh
+  s_b8b18725657b05::t_52c6079e2c64b9 48-54,56,58
+  s_b8b18725657b05::t_c973d0848f275c 55,57
+skills/oceanseek/tests/test_single_lab.py
+  s_b8b18725657b05::t_2e615fd2ca35f7 22,24-28,30-39,44-46
+  s_b8b18725657b05::t_c973d0848f275c 19-21,23,29,40-43
+skills/oceanseek/references/helm.md
+  s_b8b18725657b05::t_52c6079e2c64b9 97
+skills/oceanseek/SKILL.md
+  s_b8b18725657b05::t_c973d0848f275c 75-83
+  s_b8b18725657b05::t_4768139d9ef0c0 74,84-86
+  s_b8b18725657b05::t_5199012cc4dee9 73,87
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "5ebf5c20aac687062ebec8e9b4614f85b59e8431",
+  "prompts": {},
+  "sessions": {
+    "s_b8b18725657b05": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c1a1-7339-7082-b58a-2dfeb304c35b",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "gaoyunshan <gaoyunshan.gys@oceanbase.com>"
+    }
+  },
+  "trace_turns": {
+    "t_2e615fd2ca35f7": 28,
+    "t_4768139d9ef0c0": 28,
+    "t_5199012cc4dee9": 29,
+    "t_52c6079e2c64b9": 28,
+    "t_c973d0848f275c": 29
+  }
+}
